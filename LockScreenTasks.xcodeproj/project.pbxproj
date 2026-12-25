@@ -1,0 +1,701 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* LockScreenTasksApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* LockScreenTasksApp.swift */; };
+		A10000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* RootView.swift */; };
+		A10000000000000000000003 /* TodayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* TodayScreen.swift */; };
+		A10000000000000000000004 /* ListsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* ListsScreen.swift */; };
+		A10000000000000000000005 /* SetupScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* SetupScreen.swift */; };
+		A10000000000000000000006 /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* AppShortcuts.swift */; };
+		A10000000000000000000007 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Models.swift */; };
+		A10000000000000000000008 /* TodayRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* TodayRules.swift */; };
+		A10000000000000000000009 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* AppConfig.swift */; };
+		A1000000000000000000000A /* RemindersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* RemindersStore.swift */; };
+		A1000000000000000000000B /* WallpaperRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* WallpaperRenderer.swift */; };
+		A1000000000000000000000C /* TaskIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* TaskIntents.swift */; };
+		A1000000000000000000000D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* Assets.xcassets */; };
+		A1000000000000000000000E /* ControlsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* ControlsBundle.swift */; };
+		A1000000000000000000000F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Models.swift */; };
+		A10000000000000000000010 /* TodayRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* TodayRules.swift */; };
+		A10000000000000000000011 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* AppConfig.swift */; };
+		A10000000000000000000012 /* RemindersStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* RemindersStore.swift */; };
+		A10000000000000000000013 /* WallpaperRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* WallpaperRenderer.swift */; };
+		A10000000000000000000014 /* TaskIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* TaskIntents.swift */; };
+		A10000000000000000000015 /* LockScreenTasksControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* LockScreenTasksControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000000000000000000016 /* TodayRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* TodayRulesTests.swift */; };
+		A10000000000000000000017 /* TodayCardUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* TodayCardUITests.swift */; };
+		A10000000000000000000018 /* TodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* TodayWidget.swift */; };
+		A10000000000000000000019 /* TodayWidgetCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* TodayWidgetCard.swift */; };
+		A1000000000000000000001A /* TodayWidgetCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* TodayWidgetCard.swift */; };
+		A1000000000000000000001B /* TodayActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* TodayActivity.swift */; };
+		A1000000000000000000001C /* TodayActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* TodayActivity.swift */; };
+		A1000000000000000000001D /* TodayLiveActivityCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* TodayLiveActivityCard.swift */; };
+		A1000000000000000000001E /* TodayLiveActivityCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* TodayLiveActivityCard.swift */; };
+		A1000000000000000000001F /* TodayLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* TodayLiveActivity.swift */; };
+		A10000000000000000000020 /* Silent.wav in Resources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* Silent.wav */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A30000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A40000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000002;
+			remoteInfo = LockScreenTasksControls;
+		};
+		A30000000000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A40000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = LockScreenTasks;
+		};
+		A30000000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A40000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A50000000000000000000001;
+			remoteInfo = LockScreenTasks;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A60000000000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A10000000000000000000015 /* LockScreenTasksControls.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* LockScreenTasksApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenTasksApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* TodayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayScreen.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* ListsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListsScreen.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* SetupScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupScreen.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* TodayRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRules.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* RemindersStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemindersStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* WallpaperRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperRenderer.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* TaskIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskIntents.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A2000000000000000000000E /* ControlsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsBundle.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* LockScreenTasksControls.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LockScreenTasksControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000010 /* TodayRulesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRulesTests.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* LockScreenTasks.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LockScreenTasks.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000012 /* LockScreenTasksTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LockScreenTasksTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000013 /* LockScreenTasks.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LockScreenTasks.entitlements; sourceTree = "<group>"; };
+		A20000000000000000000014 /* Controls.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Controls.entitlements; sourceTree = "<group>"; };
+		A20000000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000016 /* TodayCardUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayCardUITests.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* LockScreenTasksUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LockScreenTasksUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000018 /* TodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidget.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* TodayWidgetCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidgetCard.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* TodayActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayActivity.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* TodayLiveActivityCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayLiveActivityCard.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* TodayLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayLiveActivity.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* Silent.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = Silent.wav; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A70000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A70000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A70000000000000000000003 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A7000000000000000000000B /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A80000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A80000000000000000000002 /* LockScreenTasks */,
+				A80000000000000000000004 /* LockScreenTasksTests */,
+				A80000000000000000000007 /* LockScreenTasksUITests */,
+				A80000000000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A80000000000000000000002 /* LockScreenTasks */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* LockScreenTasksApp.swift */,
+				A20000000000000000000002 /* RootView.swift */,
+				A20000000000000000000003 /* TodayScreen.swift */,
+				A20000000000000000000004 /* ListsScreen.swift */,
+				A20000000000000000000005 /* SetupScreen.swift */,
+				A20000000000000000000006 /* AppShortcuts.swift */,
+				A80000000000000000000003 /* Shared */,
+				A80000000000000000000006 /* Controls */,
+				A2000000000000000000000D /* Assets.xcassets */,
+				A2000000000000000000001D /* Silent.wav */,
+				A20000000000000000000013 /* LockScreenTasks.entitlements */,
+			);
+			path = LockScreenTasks;
+			sourceTree = "<group>";
+		};
+		A80000000000000000000003 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* Models.swift */,
+				A20000000000000000000008 /* TodayRules.swift */,
+				A20000000000000000000009 /* AppConfig.swift */,
+				A2000000000000000000000A /* RemindersStore.swift */,
+				A2000000000000000000000B /* WallpaperRenderer.swift */,
+				A2000000000000000000000C /* TaskIntents.swift */,
+				A20000000000000000000019 /* TodayWidgetCard.swift */,
+				A2000000000000000000001A /* TodayActivity.swift */,
+				A2000000000000000000001B /* TodayLiveActivityCard.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A80000000000000000000004 /* LockScreenTasksTests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000010 /* TodayRulesTests.swift */,
+			);
+			path = LockScreenTasksTests;
+			sourceTree = "<group>";
+		};
+		A80000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000011 /* LockScreenTasks.app */,
+				A2000000000000000000000F /* LockScreenTasksControls.appex */,
+				A20000000000000000000012 /* LockScreenTasksTests.xctest */,
+				A20000000000000000000017 /* LockScreenTasksUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A80000000000000000000006 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000E /* ControlsBundle.swift */,
+				A20000000000000000000018 /* TodayWidget.swift */,
+				A2000000000000000000001C /* TodayLiveActivity.swift */,
+				A20000000000000000000015 /* Info.plist */,
+				A20000000000000000000014 /* Controls.entitlements */,
+			);
+			path = Controls;
+			sourceTree = "<group>";
+		};
+		A80000000000000000000007 /* LockScreenTasksUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000016 /* TodayCardUITests.swift */,
+			);
+			path = LockScreenTasksUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* LockScreenTasks */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000001 /* Build configuration list for PBXNativeTarget "LockScreenTasks" */;
+			buildPhases = (
+				A70000000000000000000004 /* Sources */,
+				A70000000000000000000001 /* Frameworks */,
+				A70000000000000000000005 /* Resources */,
+				A60000000000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = LockScreenTasks;
+			productName = LockScreenTasks;
+			productReference = A20000000000000000000011 /* LockScreenTasks.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A50000000000000000000002 /* LockScreenTasksControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000002 /* Build configuration list for PBXNativeTarget "LockScreenTasksControls" */;
+			buildPhases = (
+				A70000000000000000000006 /* Sources */,
+				A70000000000000000000002 /* Frameworks */,
+				A70000000000000000000007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LockScreenTasksControls;
+			productName = LockScreenTasksControls;
+			productReference = A2000000000000000000000F /* LockScreenTasksControls.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A50000000000000000000003 /* LockScreenTasksTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000003 /* Build configuration list for PBXNativeTarget "LockScreenTasksTests" */;
+			buildPhases = (
+				A70000000000000000000008 /* Sources */,
+				A70000000000000000000003 /* Frameworks */,
+				A70000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = LockScreenTasksTests;
+			productName = LockScreenTasksTests;
+			productReference = A20000000000000000000012 /* LockScreenTasksTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A50000000000000000000004 /* LockScreenTasksUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A90000000000000000000005 /* Build configuration list for PBXNativeTarget "LockScreenTasksUITests" */;
+			buildPhases = (
+				A7000000000000000000000A /* Sources */,
+				A7000000000000000000000B /* Frameworks */,
+				A7000000000000000000000C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000003 /* PBXTargetDependency */,
+			);
+			name = LockScreenTasksUITests;
+			productName = LockScreenTasksUITests;
+			productReference = A20000000000000000000017 /* LockScreenTasksUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A40000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					A50000000000000000000002 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					A50000000000000000000003 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = A50000000000000000000001;
+					};
+					A50000000000000000000004 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = A50000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = A90000000000000000000004 /* Build configuration list for PBXProject "LockScreenTasks" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = A80000000000000000000001;
+			productRefGroup = A80000000000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* LockScreenTasks */,
+				A50000000000000000000002 /* LockScreenTasksControls */,
+				A50000000000000000000003 /* LockScreenTasksTests */,
+				A50000000000000000000004 /* LockScreenTasksUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A70000000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000D /* Assets.xcassets in Resources */,
+				A10000000000000000000020 /* Silent.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A70000000000000000000007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A70000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7000000000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A70000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* LockScreenTasksApp.swift in Sources */,
+				A10000000000000000000002 /* RootView.swift in Sources */,
+				A10000000000000000000003 /* TodayScreen.swift in Sources */,
+				A10000000000000000000004 /* ListsScreen.swift in Sources */,
+				A10000000000000000000005 /* SetupScreen.swift in Sources */,
+				A10000000000000000000006 /* AppShortcuts.swift in Sources */,
+				A10000000000000000000007 /* Models.swift in Sources */,
+				A10000000000000000000008 /* TodayRules.swift in Sources */,
+				A10000000000000000000009 /* AppConfig.swift in Sources */,
+				A1000000000000000000000A /* RemindersStore.swift in Sources */,
+				A1000000000000000000000B /* WallpaperRenderer.swift in Sources */,
+				A1000000000000000000000C /* TaskIntents.swift in Sources */,
+				A10000000000000000000019 /* TodayWidgetCard.swift in Sources */,
+				A1000000000000000000001B /* TodayActivity.swift in Sources */,
+				A1000000000000000000001D /* TodayLiveActivityCard.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A70000000000000000000006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000000E /* ControlsBundle.swift in Sources */,
+				A10000000000000000000018 /* TodayWidget.swift in Sources */,
+				A1000000000000000000000F /* Models.swift in Sources */,
+				A10000000000000000000010 /* TodayRules.swift in Sources */,
+				A10000000000000000000011 /* AppConfig.swift in Sources */,
+				A10000000000000000000012 /* RemindersStore.swift in Sources */,
+				A10000000000000000000013 /* WallpaperRenderer.swift in Sources */,
+				A10000000000000000000014 /* TaskIntents.swift in Sources */,
+				A1000000000000000000001A /* TodayWidgetCard.swift in Sources */,
+				A1000000000000000000001C /* TodayActivity.swift in Sources */,
+				A1000000000000000000001E /* TodayLiveActivityCard.swift in Sources */,
+				A1000000000000000000001F /* TodayLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A70000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000016 /* TodayRulesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000017 /* TodayCardUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA0000000000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000002 /* LockScreenTasksControls */;
+			targetProxy = A30000000000000000000001 /* PBXContainerItemProxy */;
+		};
+		AA0000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* LockScreenTasks */;
+			targetProxy = A30000000000000000000002 /* PBXContainerItemProxy */;
+		};
+		AA0000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A50000000000000000000001 /* LockScreenTasks */;
+			targetProxy = A30000000000000000000003 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AB0000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AB0000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB0000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LockScreenTasks/LockScreenTasks.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "锁屏任务";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "锁屏任务需要读取和更新提醒事项，才能把今日待办画到锁屏上。";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AB0000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LockScreenTasks/LockScreenTasks.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "锁屏任务";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "锁屏任务需要读取和更新提醒事项，才能把今日待办画到锁屏上。";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasks;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AB0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LockScreenTasks/Controls/Controls.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LockScreenTasks/Controls/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "锁屏任务";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "锁屏任务需要读取和更新提醒事项，才能完成当前任务和快速记录。";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasks.Controls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AB0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = LockScreenTasks/Controls/Controls.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LockScreenTasks/Controls/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "锁屏任务";
+				INFOPLIST_KEY_NSRemindersFullAccessUsageDescription = "锁屏任务需要读取和更新提醒事项，才能完成当前任务和快速记录。";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasks.Controls;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		AB0000000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasksTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LockScreenTasks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LockScreenTasks";
+			};
+			name = Debug;
+		};
+		AB0000000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasksTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LockScreenTasks.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LockScreenTasks";
+			};
+			name = Release;
+		};
+		AB0000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasksUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = LockScreenTasks;
+			};
+			name = Debug;
+		};
+		AB000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liquid.LockScreenTasksUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = LockScreenTasks;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A90000000000000000000001 /* Build configuration list for PBXNativeTarget "LockScreenTasks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000003 /* Debug */,
+				AB0000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000002 /* Build configuration list for PBXNativeTarget "LockScreenTasksControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000005 /* Debug */,
+				AB0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000003 /* Build configuration list for PBXNativeTarget "LockScreenTasksTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000007 /* Debug */,
+				AB0000000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000005 /* Build configuration list for PBXNativeTarget "LockScreenTasksUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000009 /* Debug */,
+				AB000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A90000000000000000000004 /* Build configuration list for PBXProject "LockScreenTasks" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB0000000000000000000001 /* Debug */,
+				AB0000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A40000000000000000000001 /* Project object */;
+}
